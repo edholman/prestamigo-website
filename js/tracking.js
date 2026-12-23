@@ -56,16 +56,6 @@
         'https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', FB_PIXEL_ID);
         fbq('track', 'PageView');
-        
-        // Add FB Pixel noscript image for non-JS environments
-        const noscript = document.createElement('noscript');
-        const img = document.createElement('img');
-        img.height = '1';
-        img.width = '1';
-        img.style.display = 'none';
-        img.src = `https://www.facebook.com/tr?id=${FB_PIXEL_ID}&ev=PageView&noscript=1`;
-        noscript.appendChild(img);
-        document.body.appendChild(noscript);
     }
 
     // Track page view on load
